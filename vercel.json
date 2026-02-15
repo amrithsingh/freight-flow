@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "api/graphql.js": {
+      "memory": 1024,
+      "maxDuration": 10
+    }
+  },
+  "rewrites": [
+    { "source": "/api/graphql", "destination": "/api/graphql" },
+    { "source": "/((?!api/).*)", "destination": "/" }
+  ]
+}
