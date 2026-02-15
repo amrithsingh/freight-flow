@@ -81,7 +81,9 @@ Admin has full CRUD access. Employee can view and flag shipments only.
 
 Deployed on Vercel. The GraphQL API runs as a serverless function at `/api/graphql`.
 
-[Live Demo](#)
+## Live Demo
+
+[View Live App](https://freight-flow-app.vercel.app/)
 
 ## License
 
